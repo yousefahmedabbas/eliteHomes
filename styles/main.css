@@ -1,0 +1,313 @@
+.navbar .nav-link {
+    transition: color 0.2s;
+}
+
+.navbar .nav-link:hover {
+    color: #6f2bf3 !important;
+}
+
+
+
+.nav-tabs .nav-link {
+    color: #6c757d;
+    border: none;
+    border-bottom: 2px solid transparent;
+    padding: 12px 20px;
+}
+
+.nav-tabs .nav-link:hover {
+    color: #6f2bf3;
+}
+
+.nav-tabs .nav-link.active {
+    color: #6f2bf3;
+    border-bottom-color: #6f2bf3;
+    background-color: #f3edff;
+}
+
+
+.dropdown-menu {
+    border-radius: 16px;
+}
+
+.hover-bg {
+    transition: .3s;
+}
+
+.hover-bg:hover {
+    background-color: #f8f9fa;
+}
+
+
+
+.resource-card {
+    transition: .3s;
+}
+
+.resource-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .1);
+}
+
+.location-1,
+.location-2,
+.location-3 {
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.location-1::before,
+.location-2::before,
+.location-3::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(124, 58, 237, .45);
+}
+
+.location-1>*,
+.location-2>*,
+.location-3>* {
+    position: relative;
+    z-index: 2;
+}
+
+.location-1 {
+    background-image: url("../Images/new-york.jpeg");
+    height: 75px;
+}
+
+.location-2 {
+    background-image: url("../Images/los-angeles.jpeg");
+    height: 75px;
+}
+
+.location-3 {
+    background-image: url("../Images/miami.jpeg");
+    height: 75px;
+}
+
+
+.buying {
+    width: 40px;
+    height: 40px;
+    background: #f3e8ff;
+}
+
+
+.reports {
+    width: 40px;
+    height: 40px;
+    background: #f3e8ff;
+}
+
+
+.investing {
+    width: 40px;
+    height: 40px;
+    background: #dcfce7;
+}
+
+
+.hero-section {
+    background: linear-gradient(to right, rgba(77, 23, 154, 0.8), rgba(89, 22, 139, 0.7)),
+        url('../Images/hero-bg-img.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    padding-top: 100px;
+}
+
+
+.text-purple {
+    color: #6f2bf3 !important;
+}
+
+.bg-purple {
+    background-color: #6f2bf3 !important;
+}
+
+.btn-purple {
+    background-color: #6f2bf3;
+    border-color: #6f2bf3;
+    color: #fff;
+}
+
+.btn-purple:hover {
+    background-color: #5a20cc;
+    border-color: #5a20cc;
+    color: #fff;
+}
+
+.btn-outline-purple {
+    color: #6f2bf3;
+    border-color: #6f2bf3;
+}
+
+.btn-outline-purple:hover {
+    background-color: #6f2bf3;
+    color: #fff;
+}
+
+
+.heart-logo {
+    width: 36px;
+    height: 36px;
+    cursor: pointer;
+}
+
+
+.heart-logo i:hover {
+    color: red;
+
+}
+
+
+
+.badge-purple {
+    background-color: #f3edff;
+    color: #6f2bf3;
+    border: 1px solid #d4bfff;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+}
+
+.badge-light {
+    background-color: rgba(255, 255, 255, 0.15) !important;
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+
+.gradient-text {
+    background: linear-gradient(to right, #6f2bf3, #9333ea, #d97706);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+
+
+
+
+
+.icon-box {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.icon-box-sm {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.icon-circle {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+}
+
+
+.contact-card {
+    transition: transform 0.2s, border-color 0.3s;
+}
+
+.contact-card:hover {
+    transform: translateY(-4px);
+    border-color: #6f2bf3 !important;
+}
+
+
+.testimonials-section {
+    background: linear-gradient(to right, #4d179a, #59168b);
+}
+
+#testimonials {
+    background: linear-gradient(135deg, #4c1d95, #581c87);
+}
+
+
+.testimonials-section .card {
+    background: #fff;
+}
+
+
+.stat-card {
+    z-index: 2;
+}
+
+
+.social-icon {
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.social-icon:hover {
+    background: rgba(255, 255, 255, 0.3);
+    color: #fff;
+}
+
+.social-icon-sm {
+    width: 36px;
+    height: 36px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.social-icon-sm:hover {
+    background: #6f2bf3;
+    color: #fff;
+}
+
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #6f2bf3;
+    box-shadow: 0 0 0 0.2rem rgba(111, 43, 243, 0.15);
+}
+
+
+.accordion-button:not(.collapsed) {
+    background-color: #f3edff;
+    color: #6f2bf3;
+}
+
+.accordion-button:focus {
+    box-shadow: 0 0 0 0.2rem rgba(111, 43, 243, 0.15);
+}
+
+
+::selection {
+    background-color: #c084fc;
+    color: #fff;
+}
